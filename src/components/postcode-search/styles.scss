@@ -24,5 +24,11 @@
     font-size: $input-font-size;
     height: $input-height;
     padding: var(--postcode__input__padding, 5px 34px 5px 5px);
+
+    // Fallbacks are browser input defaults, disabled inputs keep GOV.UK styling
+    &:not(:disabled) {
+      color: var(--postcode__input__color, FieldText);
+      background-color: var(--postcode__input__background-color, Field);
+    }
   }
 }

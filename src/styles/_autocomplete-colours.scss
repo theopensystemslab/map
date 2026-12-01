@@ -1,0 +1,56 @@
+// Colour hooks for accessible-autocomplete
+// Fallbacks match the values they replace
+
+@mixin autocomplete-colours {
+  $input-border-color: var(--autocomplete__input__border-color, #0b0c0c);
+
+  .autocomplete__input {
+    color: var(--autocomplete__input__color, FieldText);
+    background-color: var(--autocomplete__input__background-color, transparent);
+    border-color: $input-border-color;
+  }
+
+  .autocomplete__hint {
+    color: var(--autocomplete__hint__color, #505a5f);
+    background-color: var(--autocomplete__hint__background-color, Field);
+    border-color: $input-border-color;
+  }
+
+  // No fallback - when unset, `fill` is inherited as before
+  .autocomplete__dropdown-arrow-down {
+    fill: var(--autocomplete__dropdown-arrow-down__fill);
+  }
+
+  .autocomplete__menu {
+    color: var(--autocomplete__menu__color, #0b0c0c);
+    background-color: var(--autocomplete__menu__background-color, #ffffff);
+    border-color: var(--autocomplete__menu__border-color, #0b0c0c);
+  }
+
+  .autocomplete__option--odd {
+    background-color: var(
+      --autocomplete__option__odd-background-color,
+      #f3f2f1
+    );
+  }
+
+  .autocomplete__option--no-results {
+    color: var(--autocomplete__option__no-results-color, #505a5f);
+    background-color: var(
+      --autocomplete__option__no-results-background-color,
+      #f3f2f1
+    );
+  }
+
+  // Restore accessible-autocomplete's forced colours, which the rules above would override
+  @media (forced-colors: active) {
+    .autocomplete__menu {
+      border-color: FieldText;
+    }
+
+    .autocomplete__option--odd {
+      background-color: Field;
+      color: FieldText;
+    }
+  }
+}

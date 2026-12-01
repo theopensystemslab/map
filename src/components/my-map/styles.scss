@@ -19,10 +19,14 @@ $planx-dark-grey: #2c2c2c;
   opacity: 0;
   transition: opacity 0.25s;
   overflow: hidden;
-  border: #000000 solid 0.15em;
+  border: var(--map__border-color, #000000) solid 0.15em;
 }
 .map:focus {
-  outline: $gov-uk-yellow solid 0.25em;
+  outline: var(--map__focus-color, $gov-uk-yellow) solid 0.25em;
+}
+
+.geocode-autocomplete-wrapper {
+  background-color: var(--map__search__background-color, white);
 }
 
 .govuk-warning-text {
