@@ -44,8 +44,8 @@ importers:
         specifier: ^4.0.38
         version: 4.0.38(ol@10.10.0)
       ol-mapbox-style:
-        specifier: ^13.8.0
-        version: 13.8.0(ol@10.10.0)
+        specifier: ^13.10.0
+        version: 13.10.0(ol@10.10.0)
       postcode:
         specifier: ^5.1.0
         version: 5.1.0
@@ -493,8 +493,8 @@ packages:
   '@mapbox/unitbezier@1.0.0':
     resolution: {integrity: sha512-fqd515fjBmANKGGsQ286E2Wvj/XvDFpGzwJxq4CI6jMQue6Oy04uCKp+JWKF00xRTmk6cEu1jPJ9p3xqH8YWqQ==}
 
-  '@maplibre/maplibre-gl-style-spec@26.5.0':
-    resolution: {integrity: sha512-Tli0Mi9rF3117uVFkqsysXu9TPLx3AODPmWklUjbDhR4jJ849vGT5/EqWM3dBjIQgU6xxj5SZQ9ONjibqjEP+Q==}
+  '@maplibre/maplibre-gl-style-spec@26.11.0':
+    resolution: {integrity: sha512-MQMBqOkmVm7fLLun2l/bwOv9bURkvyEVISo/OYleb9/nsnfjQ6gs29isysARt5FK/k9RFM4SmH4eMTUQGlv0Pw==}
     hasBin: true
 
   '@mdx-js/react@3.1.1':
@@ -1300,8 +1300,8 @@ packages:
   css.escape@1.5.1:
     resolution: {integrity: sha512-YUifsXXuknHlUsmlgyY0PKzgPOr7/FjCePfHNt0jxm83wHZi44VDMQ7/fGNkjY3/jV1MC+1CmZbaHzugyeRtpg==}
 
-  csstype@3.2.3:
-    resolution: {integrity: sha512-z1HGKcYy2xA8AGQfwrn0PAy+PB7X/GSj3UVJW9qKyn43xWa+gl5nXmU4qqLMRzWVLFC8KusUX8T/0kCiOYpAIQ==}
+  csstype@3.2.4:
+    resolution: {integrity: sha512-PoKaoPzQapnEoqUSnHx1u6W6ku8CVEgKsnpmmzU3m1nwkidpPBQ8V/Zq2+bWNrsOKoKLwTGdbx6xF7BXP1zLVQ==}
 
   dash-ast@1.0.0:
     resolution: {integrity: sha512-Vy4dx7gquTeMcQR/hDkYLGUnwVil6vk4FOOct+djUnHOUWt+zJPJAaRIXaAFkPXtJjvlY7o3rfRu0/3hpnwoUA==}
@@ -1554,8 +1554,8 @@ packages:
     peerDependencies:
       ol: '>= 5.3.0'
 
-  ol-mapbox-style@13.8.0:
-    resolution: {integrity: sha512-Nanc5OvMnK4SgGPISMkmZ99EKP4OeGVMpP/kkqCmVirD67yeBnQXvDbXAhh1pRB4Ww3DlwagSyoj4viwr5PYUg==}
+  ol-mapbox-style@13.10.0:
+    resolution: {integrity: sha512-+6o1CcWQoP09bJRNCzWS9s5wsJf15m0lSI7hykPUGoiDfvP3kvnSNX9Ztd66DoTiBwSGXzbFCbvko5SP5mJlOw==}
     peerDependencies:
       ol: '*'
 
@@ -2221,7 +2221,7 @@ snapshots:
 
   '@mapbox/unitbezier@1.0.0': {}
 
-  '@maplibre/maplibre-gl-style-spec@26.5.0':
+  '@maplibre/maplibre-gl-style-spec@26.11.0':
     dependencies:
       '@mapbox/jsonlint-lines-primitives': 2.0.3
       '@mapbox/unitbezier': 1.0.0
@@ -2688,7 +2688,7 @@ snapshots:
 
   '@types/react@19.2.18':
     dependencies:
-      csstype: 3.2.3
+      csstype: 3.2.4
 
   '@types/trusted-types@2.0.7': {}
 
@@ -2857,7 +2857,7 @@ snapshots:
 
   css.escape@1.5.1: {}
 
-  csstype@3.2.3: {}
+  csstype@3.2.4: {}
 
   dash-ast@1.0.0: {}
 
@@ -3140,9 +3140,9 @@ snapshots:
     dependencies:
       ol: 10.10.0
 
-  ol-mapbox-style@13.8.0(ol@10.10.0):
+  ol-mapbox-style@13.10.0(ol@10.10.0):
     dependencies:
-      '@maplibre/maplibre-gl-style-spec': 26.5.0
+      '@maplibre/maplibre-gl-style-spec': 26.11.0
       mapbox-to-css-font: 3.3.0
       ol: 10.10.0
 
