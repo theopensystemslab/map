@@ -1,7 +1,7 @@
 // Colour hooks for accessible-autocomplete
 // Fallbacks match the values they replace
 
-@mixin autocomplete-colours {
+@mixin autocomplete-colors {
   $input-border-color: var(--autocomplete__input__border-color, #0b0c0c);
 
   .autocomplete__input {
@@ -42,7 +42,7 @@
     );
   }
 
-  // Restore accessible-autocomplete's forced colours, which the rules above would override
+  // Restore accessible-autocomplete's forced colors, which the rules above would override
   @media (forced-colors: active) {
     .autocomplete__menu {
       border-color: FieldText;

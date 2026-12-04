@@ -12,7 +12,7 @@ incremented for features.
 ### [Unreleased]
 
 ### Added
-- feat: CSS custom properties for component colours, to support dark mode within PlanX. Defaults are unchanged - see [docs/how-to-theme-components.md](docs/how-to-theme-components.md)
+- feat: CSS custom properties for component colors, to support dark mode within PlanX. Defaults are unchanged - see [docs/how-to-theme-components.md](docs/how-to-theme-components.md)
 
 ### [1.0.0-alpha.17] - 2026-10-01
 

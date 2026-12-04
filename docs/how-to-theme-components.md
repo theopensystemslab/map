@@ -1,4 +1,4 @@
-# How to: Theme component colours
+# How to: Theme component colors
 
 Set these CSS custom properties on the component or any ancestor (e.g. `:root`) to theme it, e.g. for dark mode. Unset properties keep the defaults.
 

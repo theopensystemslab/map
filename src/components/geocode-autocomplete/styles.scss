@@ -1,8 +1,8 @@
-@use "../../styles/autocomplete-colours" as *;
+@use "../../styles/autocomplete-colors" as *;
 @import "govuk-frontend/dist/govuk/index";
 
 :host {
-  @include autocomplete-colours;
+  @include autocomplete-colors;
 
   $font-family: var(
     --autocomplete__font-family,

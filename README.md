@@ -30,7 +30,7 @@ These web components can be used independently or together following GOV.UK's [A
 
 - Interactive web component docs [oslmap.netlify.app](https://oslmap.netlify.app)
 - [CodeSandbox](https://codesandbox.io/s/confident-benz-rr0s9?file=/index.html) (note: update the CDN script with a version number for new features)
-- [Theming component colours](https://github.com/theopensystemslab/map/blob/main/docs/how-to-theme-components.md), e.g. for dark mode
+- [Theming component colors](https://github.com/theopensystemslab/map/blob/main/docs/how-to-theme-components.md), e.g. for dark mode
 
 Find these components in the wild, including what we're learning through public beta user-testing, at [https://www.ripa.digital/](https://www.ripa.digital/).
 
