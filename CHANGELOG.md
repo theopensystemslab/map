@@ -9,6 +9,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 The minor version will be incremented upon a breaking change and the patch version will be
 incremented for features.
 
+### [Unreleased]
+
+### Added
+- feat: CSS custom properties for component colors, to support dark mode within PlanX. Defaults are unchanged - see [docs/how-to-theme-components.md](docs/how-to-theme-components.md)
+
 ### [1.0.0-alpha.17] - 2026-10-01
 
 ### Fixed

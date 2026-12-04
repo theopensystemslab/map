@@ -990,7 +990,7 @@ export class MyMap extends LitElement {
                 <span class="govuk-visually-hidden">Error:</span>
                 ${this._searchError}
               </div>
-              <div style="background-color: white">
+              <div class="geocode-autocomplete-wrapper">
                 <geocode-autocomplete
                   id="geocode-autocomplete"
                   arrowStyle="light"

@@ -1,6 +1,9 @@
+@use "../../styles/autocomplete-colors" as *;
 @import "govuk-frontend/dist/govuk/index";
 
 :host {
+  @include autocomplete-colors;
+
   $font-family: var(
     --autocomplete__font-family,
     "GDS Transport",
