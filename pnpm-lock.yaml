@@ -38,14 +38,14 @@ importers:
         specifier: ^3.3.2
         version: 3.3.3
       ol:
-        specifier: ^10.9.0
-        version: 10.10.0
+        specifier: ^10.11.0
+        version: 10.11.0
       ol-ext:
         specifier: ^4.0.38
-        version: 4.0.38(ol@10.10.0)
+        version: 4.0.38(ol@10.11.0)
       ol-mapbox-style:
         specifier: ^13.10.0
-        version: 13.10.0(ol@10.10.0)
+        version: 13.10.0(ol@10.11.0)
       postcode:
         specifier: ^5.1.0
         version: 5.1.0
@@ -1184,8 +1184,8 @@ packages:
   '@webcontainer/env@1.1.1':
     resolution: {integrity: sha512-6aN99yL695Hi9SuIk1oC88l9o0gmxL1nGWWQ/kNy81HigJ0FoaoTXpytCj6ItzgyCEwA9kF1wixsTuv5cjsgng==}
 
-  '@zarrita/storage@0.2.0':
-    resolution: {integrity: sha512-855ZXqtnds7spnT8vNvD+MXa3QExP1m2GqShe8yt7uZXHnQLgJHgkpVwFjE1B0KDDRO0ki09hmk6OboTaIfPsQ==}
+  '@zarrita/storage@0.2.1':
+    resolution: {integrity: sha512-IdRYg9hFUXEvZ2KFtJktOMRtzCWIT7In0UU+LFSZejoeUBH/b89Ok9FodLM7Qx9cQGt1ASD9AK9LFogaNzLGhQ==}
 
   accessible-autocomplete@3.0.1:
     resolution: {integrity: sha512-xMshgc2LT5addvvfCTGzIkRrvhbOFeylFSnSMfS/PdjvvvElZkakCwxO3/yJYBWyi1hi3tZloqOJQ5kqqJtH4g==}
@@ -1339,8 +1339,8 @@ packages:
   dompurify@3.4.17:
     resolution: {integrity: sha512-B/pSlYVHQ58kqISD/yDjuJ1yfzI34m1gF4lAod2bwSRhiN4K5Cl3H8Af7hqB2PmTL911tdEudnnXn5FnhRoz0w==}
 
-  earcut@3.2.3:
-    resolution: {integrity: sha512-vnS4AVwp1KHAF13i1vp1/2D5evWy3k5u/iW/B81QVsUZtV8cv2tU0b2VNFlqvh4kYwrFMDdjPCfAmfyJW9y14Q==}
+  earcut@3.2.4:
+    resolution: {integrity: sha512-FHc6yNpnTORB0tM5kmZ03iD2mDuNakDE2lvf4Hw1XkfxtEHIGVi01B/GqUSwx+NcC1WGjidAfpTXzeALtPtfpg==}
 
   entities@7.0.1:
     resolution: {integrity: sha512-TWrgLOFUQTH994YUyl1yT4uyavY5nNB5muff+RtWaqNVCAK408b5ZnnbNAUEWLTCpum9w6arT70i1XdQ4UeOPA==}
@@ -1559,8 +1559,8 @@ packages:
     peerDependencies:
       ol: '*'
 
-  ol@10.10.0:
-    resolution: {integrity: sha512-tLPKn6zl+6uWdPufYlqG/lQzuVUTVmfwahQqVr5+wZNyZecyAtIhMTyOtKpu7ooNDLY2sEjKZNXw9HL+sOjC1A==}
+  ol@10.11.0:
+    resolution: {integrity: sha512-OJ+lrx7kx/1O7Xx18Ff9QkVnwZIEL0OuhJQSy2sYgzzDvyZ2qHvuZEGAajbSstUyBwaS1OtQ4RWnY84tRMDdqg==}
 
   open@10.2.0:
     resolution: {integrity: sha512-YgBpdJHPyQ2UE5x+hlSXcnejzAvD0b22U2OuAP+8OnlJT+PjWPxtgmGqKKc+RgTM63U9gN0YzrYc71R2WT/hTA==}
@@ -1843,8 +1843,8 @@ packages:
     resolution: {integrity: sha512-5uKD0nqiYVzlmCRs01Fhs2BdkEgBS3SAVP6ndrBsuK42iC2+JHyxM05Rm9G8+5mkmRtzMZGY8Ct5+mliZxU/Ww==}
     engines: {node: '>=18.12.0'}
 
-  unzipit@2.0.0:
-    resolution: {integrity: sha512-DVeVIWUZCAQPNzm5sB0hpsG1GygTTdBnzNtYYEpInkttx5evkyqRgZi6rTczoySqp8hO5jHVKzrH0f23X8FZLg==}
+  unzipit@2.1.1:
+    resolution: {integrity: sha512-GNIM737c1VV8Z5VD2gSs3SERnqe7KS+dHAmqN9GzdXHB3k4NfXcgNv0+z0br7gJZdhJvv8+MCxBwLvRy7fOhyg==}
     engines: {node: '>=18'}
 
   use-sync-external-store@1.7.0:
@@ -1997,8 +1997,8 @@ packages:
     engines: {node: '>= 14.6'}
     hasBin: true
 
-  zarrita@0.7.4:
-    resolution: {integrity: sha512-NChufj86SceFj45z4CYjndmI98dphaG7hU8Wj0UGpMyT21o0V3HTY6zo87aSobYWts1tNFivSXzH2AR1AkaWjA==}
+  zarrita@0.7.7:
+    resolution: {integrity: sha512-OxqPFBEHbqtupl3Y9ZX37nXrAbk0UljXdr6ykHiFaz/1vXnb9/EYHXCWjPQ3syc4Ssdu//s8INVgeJHThMF8dA==}
 
   zstddec@0.2.0:
     resolution: {integrity: sha512-oyPnDa1X5c13+Y7mA/FDMNJrn4S8UNBe0KCqtDmor40Re7ALrPN6npFwyYVRRh+PqozZQdeg23QtbcamZnG5rA==}
@@ -2768,10 +2768,10 @@ snapshots:
 
   '@webcontainer/env@1.1.1': {}
 
-  '@zarrita/storage@0.2.0':
+  '@zarrita/storage@0.2.1':
     dependencies:
       reference-spec-reader: 0.2.0
-      unzipit: 2.0.0
+      unzipit: 2.1.1
 
   accessible-autocomplete@3.0.1: {}
 
@@ -2901,7 +2901,7 @@ snapshots:
       '@types/trusted-types': 2.0.7
     optional: true
 
-  earcut@3.2.3: {}
+  earcut@3.2.4: {}
 
   entities@7.0.1: {}
 
@@ -3151,24 +3151,24 @@ snapshots:
 
   obug@3.0.0: {}
 
-  ol-ext@4.0.38(ol@10.10.0):
+  ol-ext@4.0.38(ol@10.11.0):
     dependencies:
-      ol: 10.10.0
+      ol: 10.11.0
 
-  ol-mapbox-style@13.10.0(ol@10.10.0):
+  ol-mapbox-style@13.10.0(ol@10.11.0):
     dependencies:
       '@maplibre/maplibre-gl-style-spec': 26.11.0
       mapbox-to-css-font: 3.3.0
-      ol: 10.10.0
+      ol: 10.11.0
 
-  ol@10.10.0:
+  ol@10.11.0:
     dependencies:
       '@types/rbush': 4.0.0
-      earcut: 3.2.3
+      earcut: 3.2.4
       geotiff: 3.1.0-beta.0
       pbf: 5.1.2
       rbush: 4.0.1
-      zarrita: 0.7.4
+      zarrita: 0.7.7
 
   open@10.2.0:
     dependencies:
@@ -3496,7 +3496,7 @@ snapshots:
       picomatch: 4.0.7
       webpack-virtual-modules: 0.6.2
 
-  unzipit@2.0.0: {}
+  unzipit@2.1.1: {}
 
   use-sync-external-store@1.7.0(react@19.2.8):
     dependencies:
@@ -3571,9 +3571,9 @@ snapshots:
   yaml@2.9.1:
     optional: true
 
-  zarrita@0.7.4:
+  zarrita@0.7.7:
     dependencies:
-      '@zarrita/storage': 0.2.0
+      '@zarrita/storage': 0.2.1
       numcodecs: 0.3.2
 
   zstddec@0.2.0: {}
