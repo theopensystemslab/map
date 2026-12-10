@@ -9,6 +9,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 The minor version will be incremented upon a breaking change and the patch version will be
 incremented for features.
 
+### [Unreleased]
+
+### Added
+- feat: `basemapTheme` prop on `<my-map />` for Ordnance Survey's dark vector tiles style, to support dark mode within PlanX. Accepts `"light"` (default), `"dark"` or `"auto"` (follows the user's OS colour scheme), and can be changed after the map has loaded. Only applies to the `OSVectorTile` basemap
+
+### Changed
+- The `OSVectorTile` basemap no longer briefly renders in OpenLayers' default blue style while the OS style loads
+
 ### [1.0.0-alpha.18] - 2026-12-09
 
 ### Added

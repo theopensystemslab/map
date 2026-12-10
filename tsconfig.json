@@ -13,6 +13,7 @@
     "noImplicitReturns": true,
     "noUnusedLocals": true,
     "noUnusedParameters": true,
+    "resolveJsonModule": true,
     "outDir": "./types",
     "rootDir": "./src",
     "skipLibCheck": true,
