@@ -179,6 +179,17 @@ const meta: Meta = {
         },
       },
     },
+    basemapTheme: {
+      description:
+        'Light or dark OS vector tiles basemap. "auto" follows the user\'s OS colour scheme. Has no effect on other basemaps.',
+      control: "inline-radio",
+      options: ["light", "dark", "auto"],
+      table: {
+        category: "Basemap / API",
+        type: { summary: '"light" | "dark" | "auto"' },
+        defaultValue: { summary: '"light"' },
+      },
+    },
     // ── Drawing ──────────────────────────────────────────────────
     drawMode: {
       description: "Enables the polygon drawing tool.",
@@ -391,6 +402,18 @@ type Story = StoryObj;
 export const OsVectorTiles: Story = {
   name: "Basic: OS vector tiles basemap",
   render: () => `<my-map zoom="18" osVectorTilesApiKey="${osApiKey}"</my-map>`,
+};
+
+/**
+ * OS vector tiles in Ordnance Survey's dark style, e.g. for dark mode.
+ * Use `basemapTheme="auto"` to follow the user's OS colour scheme instead.
+ * Pass light `drawColor`, `featureColor` and `markerColor` values, as the dark grey defaults won't show up.
+ * Falls back to an OpenStreetMap basemap, without a dark style, if no key is provided.
+ */
+export const OsVectorTilesDark: Story = {
+  name: "Basic: OS vector tiles basemap, dark",
+  render: () =>
+    `<my-map zoom="18" osVectorTilesApiKey="${osApiKey}" basemapTheme="dark" showScale showNorthArrow></my-map>`,
 };
 
 /**

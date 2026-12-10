@@ -162,3 +162,24 @@ $zoom-stack-top: calc(0.5em + #{3 * $control-size + $control-gap});
   color: black;
   background-color: $gov-uk-yellow;
 }
+
+// Dark OS vector tile basemap (basemapTheme="dark" or "auto")
+// Controls follow the basemap rather than the page, so these keep them legible against it
+$os-dark-basemap-background: #010101; // matches the OS dark style's background layer
+
+.map.map--dark {
+  background-color: $os-dark-basemap-background;
+}
+
+.map--dark .ol-control button {
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.8);
+}
+
+.map--dark .ol-scale-line-inner {
+  border-color: white;
+  color: white;
+}
+
+.map--dark .north-arrow-control img {
+  filter: invert(1);
+}

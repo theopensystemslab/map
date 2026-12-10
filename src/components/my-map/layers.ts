@@ -12,10 +12,14 @@ import { Feature } from "ol";
 import { Geometry } from "ol/geom";
 
 export type BasemapEnum =
-  | "OSM"
-  | "MapboxSatellite"
-  | "OSRaster"
-  | "OSVectorTile";
+  "OSM" | "MapboxSatellite" | "OSRaster" | "OSVectorTile";
+
+/**
+ * Only the OSVectorTile basemap has a dark style; "auto" follows the user's OS setting
+ */
+export type BasemapThemeEnum = "light" | "dark" | "auto";
+
+export type BasemapTheme = Exclude<BasemapThemeEnum, "auto">;
 
 export function makeDefaultTileLayer(): TileLayer<OSM> {
   const layer = new TileLayer({
@@ -76,8 +80,11 @@ export function makeOsVectorTileBasemap(
     proxyEndpoint,
     params: { srs: "3857" },
   });
+  // Style is applied separately via `applyOsVectorTileStyle()`, so it can change with the basemap theme
   const osVectorTileLayer = new VectorTileLayer({
     declutter: true,
+    // Render nothing until the OS style loads, rather than OpenLayers' default blue style
+    style: null,
     source: new VectorTileSource({
       format: new MVT(),
       url: vectorTileServiceUrl,
@@ -85,18 +92,61 @@ export function makeOsVectorTileBasemap(
     }),
   });
 
+  osVectorTileLayer.set("name", "osVectorTileBasemap");
+  return osVectorTileLayer;
+}
+
+// Cache styles so switching theme back and forth doesn't refetch them
+const osVectorTileStyleCache: Record<string, Promise<any>> = {};
+
+function loadOsVectorTileStyle(
+  theme: BasemapTheme,
+  apiKey: string,
+  proxyEndpoint: string,
+): Promise<any> {
+  if (theme === "dark") {
+    // Not served by the OS API, so bundled as a separate chunk that only dark mode users download
+    osVectorTileStyleCache.dark ??=
+      import("../../lib/os-styles/OS_VTS_3857_Dark.json").then(
+        (module) => module.default,
+      );
+    return osVectorTileStyleCache.dark;
+  }
+
   const vectorTileStyleUrl = getServiceURL({
     service: "vectorTileStyle",
     apiKey,
     proxyEndpoint,
     params: { srs: "3857" },
   });
-  // ref https://github.com/openlayers/ol-mapbox-style#usage-example
-  fetch(vectorTileStyleUrl)
+  osVectorTileStyleCache[vectorTileStyleUrl] ??= fetch(vectorTileStyleUrl)
     .then((response) => response.json())
-    .then((glStyle) => stylefunction(osVectorTileLayer, glStyle, "esri"))
-    .catch((error) => console.log(error));
+    .catch((error) => {
+      // Allow a later theme change to retry
+      delete osVectorTileStyleCache[vectorTileStyleUrl];
+      throw error;
+    });
+  return osVectorTileStyleCache[vectorTileStyleUrl];
+}
 
-  osVectorTileLayer.set("name", "osVectorTileBasemap");
-  return osVectorTileLayer;
+/**
+ * Style an OS vector tile layer in the light (OS default) or dark style.
+ * The tiles are the same for both; only the styling changes.
+ */
+export async function applyOsVectorTileStyle(
+  layer: VectorTileLayer,
+  theme: BasemapTheme,
+  apiKey: string,
+  proxyEndpoint: string,
+): Promise<void> {
+  // Track the most recent request, so a slow earlier load can't overwrite it
+  layer.set("basemapTheme", theme);
+  try {
+    const glStyle = await loadOsVectorTileStyle(theme, apiKey, proxyEndpoint);
+    if (layer.get("basemapTheme") !== theme) return;
+    // ref https://github.com/openlayers/ol-mapbox-style#usage-example
+    stylefunction(layer, glStyle, "esri");
+  } catch (error) {
+    console.log(error);
+  }
 }

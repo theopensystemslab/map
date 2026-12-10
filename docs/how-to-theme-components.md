@@ -34,3 +34,5 @@ Labels, hints and errors use GOV.UK Frontend tokens (e.g. `--govuk-text-colour`)
 - `--map__search__background-color`
 
 Map controls and overlays aren't themeable, as they sit on the basemap. Use props such as `drawColor` and `featureColor` for features drawn on the map.
+
+For a dark basemap, set `basemapTheme="dark"`, or `"auto"` to follow the user's OS colour scheme. This only applies to the `OSVectorTile` basemap. Controls adjust automatically to stay legible on it, but the dark grey `markerColor` and `drawPointColor` defaults and the blue `featureColor` default won't show up well, so pass lighter colours in dark mode.

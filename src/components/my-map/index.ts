@@ -1,4 +1,4 @@
-import { html, LitElement, unsafeCSS } from "lit";
+import { html, LitElement, PropertyValues, unsafeCSS } from "lit";
 import { customElement, property, state } from "lit/decorators.js";
 import apply from "ol-mapbox-style";
 import { defaults as defaultControls, ScaleLine } from "ol/control";
@@ -40,7 +40,10 @@ import {
 } from "./drawing";
 import pinIcon from "./icons/poi-alt.svg";
 import {
+  applyOsVectorTileStyle,
   BasemapEnum,
+  BasemapTheme,
+  BasemapThemeEnum,
   makeDefaultTileLayer,
   makeMapboxSatelliteBasemap,
   makeOSRasterBasemap,
@@ -92,6 +95,12 @@ export class MyMap extends LitElement {
 
   @property({ type: String })
   basemap: BasemapEnum = "OSVectorTile";
+
+  /**
+   * Only applies to the OSVectorTile basemap. "auto" follows the user's OS colour scheme
+   */
+  @property({ type: String })
+  basemapTheme: BasemapThemeEnum = "light";
 
   @property({ type: String })
   projection: ProjectionEnum = "EPSG:4326";
@@ -299,6 +308,16 @@ export class MyMap extends LitElement {
   @state()
   private _searchError: string | undefined = undefined;
 
+  // Tracks the user's OS colour scheme, for basemapTheme="auto"
+  @state()
+  private _prefersDarkColorScheme = false;
+
+  private _colorSchemeQuery?: MediaQueryList;
+
+  private _osVectorTileBasemap?: VectorTileLayer;
+
+  private _appliedBasemapTheme?: BasemapTheme;
+
   // set class property (map doesn't require any reactivity using @state)
   map?: Map;
 
@@ -326,6 +345,7 @@ export class MyMap extends LitElement {
         this.osProxyEndpoint,
         this.osCopyright,
       );
+      this._osVectorTileBasemap = osVectorTileBasemap;
       basemapLayers.push(osVectorTileBasemap);
     } else if (this.basemap === "OSRaster" && isUsingOS) {
       osRasterBasemap = makeOSRasterBasemap(
@@ -404,6 +424,7 @@ export class MyMap extends LitElement {
     });
 
     this.map = map;
+    this._applyBasemapTheme();
 
     if (this.basemap === "MapboxSatellite" && mapboxSatelliteBasemap) {
       apply(
@@ -1030,10 +1051,63 @@ export class MyMap extends LitElement {
           />`;
   }
 
+  connectedCallback() {
+    super.connectedCallback();
+    this._colorSchemeQuery = window.matchMedia?.(
+      "(prefers-color-scheme: dark)",
+    );
+    this._prefersDarkColorScheme = Boolean(this._colorSchemeQuery?.matches);
+    this._colorSchemeQuery?.addEventListener(
+      "change",
+      this._handleColorSchemeChange,
+    );
+  }
+
+  // switch the basemap style when the theme changes after the map is built
+  updated(changedProperties: PropertyValues) {
+    if (
+      changedProperties.has("basemapTheme") ||
+      changedProperties.has("_prefersDarkColorScheme")
+    ) {
+      this._applyBasemapTheme();
+    }
+  }
+
   // unmount the map
   disconnectedCallback() {
     super.disconnectedCallback();
+    this._colorSchemeQuery?.removeEventListener(
+      "change",
+      this._handleColorSchemeChange,
+    );
     this.map?.dispose();
+  }
+
+  private _handleColorSchemeChange = (event: MediaQueryListEvent) => {
+    this._prefersDarkColorScheme = event.matches;
+  };
+
+  private get _resolvedBasemapTheme(): BasemapTheme {
+    if (this.basemapTheme === "auto") {
+      return this._prefersDarkColorScheme ? "dark" : "light";
+    }
+    return this.basemapTheme === "dark" ? "dark" : "light";
+  }
+
+  /**
+   * Style the OS vector tile basemap, and set the "map--dark" class so controls stay legible.
+   * Other basemaps have no dark style, so are left unchanged.
+   */
+  private _applyBasemapTheme() {
+    const layer = this._osVectorTileBasemap;
+    const theme = this._resolvedBasemapTheme;
+    if (!layer || theme === this._appliedBasemapTheme) return;
+
+    this._appliedBasemapTheme = theme;
+    this.map
+      ?.getTargetElement()
+      ?.classList.toggle("map--dark", theme === "dark");
+    applyOsVectorTileStyle(layer, theme, this.osApiKey, this.osProxyEndpoint);
   }
 
   /**

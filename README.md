@@ -48,6 +48,7 @@ For the map:
   - Basemap `"OSRaster"` uses the OS Maps API
   - Basemap `"MapboxSatellite"` requires a Mapbox Access Token with with scope `style:read`
   - The `"OSM"` (OpenStreetMap) basemap is available for users without any keys, and as a fallback if any of the above basemaps fail to build
+- `basemapTheme` can be `"light"` (default), `"dark"` or `"auto"` (follows the user's OS colour scheme). It only applies to the `"OSVectorTile"` basemap, using Ordnance Survey's [dark style](https://github.com/OrdnanceSurvey/OS-Vector-Tile-API-Stylesheets), and can be changed after the map has loaded
 - `clickFeatures` requires the OS Features API
 
 When using Ordnance Survey APIs:
