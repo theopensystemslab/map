@@ -58,10 +58,10 @@ importers:
     devDependencies:
       '@storybook/addon-docs':
         specifier: ^10.4.5
-        version: 10.5.10(@types/react@19.2.18)(esbuild@0.28.2)(rollup@4.67.4)(storybook@10.6.9(@types/react@19.2.18)(prettier@3.9.10)(react@19.2.8))(vite@6.4.5(@types/node@25.9.12)(sass@1.105.0)(yaml@2.9.1))
+        version: 10.5.10(@types/react@19.2.18)(esbuild@0.28.2)(rollup@4.67.4)(storybook@10.6.9(@types/react@19.2.18)(prettier@3.9.10)(react@19.2.8))(vite@6.4.6(@types/node@25.9.12)(sass@1.105.0)(yaml@2.9.1))
       '@storybook/web-components-vite':
         specifier: ^10.4.5
-        version: 10.5.10(esbuild@0.28.2)(lit@3.3.3)(rollup@4.67.4)(storybook@10.6.9(@types/react@19.2.18)(prettier@3.9.10)(react@19.2.8))(vite@6.4.5(@types/node@25.9.12)(sass@1.105.0)(yaml@2.9.1))
+        version: 10.5.10(esbuild@0.28.2)(lit@3.3.3)(rollup@4.67.4)(storybook@10.6.9(@types/react@19.2.18)(prettier@3.9.10)(react@19.2.8))(vite@6.4.6(@types/node@25.9.12)(sass@1.105.0)(yaml@2.9.1))
       '@testing-library/dom':
         specifier: ^10.4.2
         version: 10.4.2
@@ -105,11 +105,11 @@ importers:
         specifier: ^5.8.3
         version: 5.9.3
       vite:
-        specifier: ^6.4.5
-        version: 6.4.5(@types/node@25.9.12)(sass@1.105.0)(yaml@2.9.1)
+        specifier: ^6.4.6
+        version: 6.4.6(@types/node@25.9.12)(sass@1.105.0)(yaml@2.9.1)
       vitest:
         specifier: 5.0.5
-        version: 5.0.5(@types/node@25.9.12)(@vitest/ui@5.0.5)(happy-dom@21.0.4)(vite@6.4.5(@types/node@25.9.12)(sass@1.105.0)(yaml@2.9.1))
+        version: 5.0.5(@types/node@25.9.12)(@vitest/ui@5.0.5)(happy-dom@21.0.4)(vite@6.4.6(@types/node@25.9.12)(sass@1.105.0)(yaml@2.9.1))
       wait-for-expect:
         specifier: ^3.0.2
         version: 3.0.2
@@ -1855,8 +1855,8 @@ packages:
   utrie@1.0.2:
     resolution: {integrity: sha512-1MLa5ouZiOmQzUbjbu9VmjLzn1QLXBhwpUa7kdLUQK+KQ5KA9I1vk5U4YHe/X2Ch7PYnJfWuWT+VbuxbGwljhw==}
 
-  vite@6.4.5:
-    resolution: {integrity: sha512-4enwjFfi4IwtEh0w+jPzpLVOFQiPHmmzPxcHXQOyEur47o6u0jE573DmGpjA+7irXoMLYRZD5ZaFUEneS3abPg==}
+  vite@6.4.6:
+    resolution: {integrity: sha512-RtsraAwEG68idOA6iUOoIpOlcSKROnf815aIq9qHTSrDNpLoBrBa12suyfcEd8qn0xwOVQI1Yhm1GbmTjF600A==}
     engines: {node: ^18.0.0 || ^20.0.0 || >=22.0.0}
     hasBin: true
     peerDependencies:
@@ -2546,10 +2546,10 @@ snapshots:
     optionalDependencies:
       jspdf: 4.2.1
 
-  '@storybook/addon-docs@10.5.10(@types/react@19.2.18)(esbuild@0.28.2)(rollup@4.67.4)(storybook@10.6.9(@types/react@19.2.18)(prettier@3.9.10)(react@19.2.8))(vite@6.4.5(@types/node@25.9.12)(sass@1.105.0)(yaml@2.9.1))':
+  '@storybook/addon-docs@10.5.10(@types/react@19.2.18)(esbuild@0.28.2)(rollup@4.67.4)(storybook@10.6.9(@types/react@19.2.18)(prettier@3.9.10)(react@19.2.8))(vite@6.4.6(@types/node@25.9.12)(sass@1.105.0)(yaml@2.9.1))':
     dependencies:
       '@mdx-js/react': 3.1.1(@types/react@19.2.18)(react@19.2.8)
-      '@storybook/csf-plugin': 10.5.10(esbuild@0.28.2)(rollup@4.67.4)(storybook@10.6.9(@types/react@19.2.18)(prettier@3.9.10)(react@19.2.8))(vite@6.4.5(@types/node@25.9.12)(sass@1.105.0)(yaml@2.9.1))
+      '@storybook/csf-plugin': 10.5.10(esbuild@0.28.2)(rollup@4.67.4)(storybook@10.6.9(@types/react@19.2.18)(prettier@3.9.10)(react@19.2.8))(vite@6.4.6(@types/node@25.9.12)(sass@1.105.0)(yaml@2.9.1))
       '@storybook/icons': 2.1.0(react@19.2.8)
       '@storybook/react-dom-shim': 10.5.10(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(storybook@10.6.9(@types/react@19.2.18)(prettier@3.9.10)(react@19.2.8))
       react: 19.2.8
@@ -2565,25 +2565,25 @@ snapshots:
       - vite
       - webpack
 
-  '@storybook/builder-vite@10.5.10(esbuild@0.28.2)(rollup@4.67.4)(storybook@10.6.9(@types/react@19.2.18)(prettier@3.9.10)(react@19.2.8))(vite@6.4.5(@types/node@25.9.12)(sass@1.105.0)(yaml@2.9.1))':
+  '@storybook/builder-vite@10.5.10(esbuild@0.28.2)(rollup@4.67.4)(storybook@10.6.9(@types/react@19.2.18)(prettier@3.9.10)(react@19.2.8))(vite@6.4.6(@types/node@25.9.12)(sass@1.105.0)(yaml@2.9.1))':
     dependencies:
-      '@storybook/csf-plugin': 10.5.10(esbuild@0.28.2)(rollup@4.67.4)(storybook@10.6.9(@types/react@19.2.18)(prettier@3.9.10)(react@19.2.8))(vite@6.4.5(@types/node@25.9.12)(sass@1.105.0)(yaml@2.9.1))
+      '@storybook/csf-plugin': 10.5.10(esbuild@0.28.2)(rollup@4.67.4)(storybook@10.6.9(@types/react@19.2.18)(prettier@3.9.10)(react@19.2.8))(vite@6.4.6(@types/node@25.9.12)(sass@1.105.0)(yaml@2.9.1))
       storybook: 10.6.9(@types/react@19.2.18)(prettier@3.9.10)(react@19.2.8)
       ts-dedent: 2.3.0
-      vite: 6.4.5(@types/node@25.9.12)(sass@1.105.0)(yaml@2.9.1)
+      vite: 6.4.6(@types/node@25.9.12)(sass@1.105.0)(yaml@2.9.1)
     transitivePeerDependencies:
       - esbuild
       - rollup
       - webpack
 
-  '@storybook/csf-plugin@10.5.10(esbuild@0.28.2)(rollup@4.67.4)(storybook@10.6.9(@types/react@19.2.18)(prettier@3.9.10)(react@19.2.8))(vite@6.4.5(@types/node@25.9.12)(sass@1.105.0)(yaml@2.9.1))':
+  '@storybook/csf-plugin@10.5.10(esbuild@0.28.2)(rollup@4.67.4)(storybook@10.6.9(@types/react@19.2.18)(prettier@3.9.10)(react@19.2.8))(vite@6.4.6(@types/node@25.9.12)(sass@1.105.0)(yaml@2.9.1))':
     dependencies:
       storybook: 10.6.9(@types/react@19.2.18)(prettier@3.9.10)(react@19.2.8)
       unplugin: 2.3.11
     optionalDependencies:
       esbuild: 0.28.2
       rollup: 4.67.4
-      vite: 6.4.5(@types/node@25.9.12)(sass@1.105.0)(yaml@2.9.1)
+      vite: 6.4.6(@types/node@25.9.12)(sass@1.105.0)(yaml@2.9.1)
 
   '@storybook/global@5.0.0': {}
 
@@ -2603,12 +2603,12 @@ snapshots:
     optionalDependencies:
       '@types/react': 19.2.18
 
-  '@storybook/web-components-vite@10.5.10(esbuild@0.28.2)(lit@3.3.3)(rollup@4.67.4)(storybook@10.6.9(@types/react@19.2.18)(prettier@3.9.10)(react@19.2.8))(vite@6.4.5(@types/node@25.9.12)(sass@1.105.0)(yaml@2.9.1))':
+  '@storybook/web-components-vite@10.5.10(esbuild@0.28.2)(lit@3.3.3)(rollup@4.67.4)(storybook@10.6.9(@types/react@19.2.18)(prettier@3.9.10)(react@19.2.8))(vite@6.4.6(@types/node@25.9.12)(sass@1.105.0)(yaml@2.9.1))':
     dependencies:
-      '@storybook/builder-vite': 10.5.10(esbuild@0.28.2)(rollup@4.67.4)(storybook@10.6.9(@types/react@19.2.18)(prettier@3.9.10)(react@19.2.8))(vite@6.4.5(@types/node@25.9.12)(sass@1.105.0)(yaml@2.9.1))
+      '@storybook/builder-vite': 10.5.10(esbuild@0.28.2)(rollup@4.67.4)(storybook@10.6.9(@types/react@19.2.18)(prettier@3.9.10)(react@19.2.8))(vite@6.4.6(@types/node@25.9.12)(sass@1.105.0)(yaml@2.9.1))
       '@storybook/web-components': 10.5.10(lit@3.3.3)(storybook@10.6.9(@types/react@19.2.18)(prettier@3.9.10)(react@19.2.8))
       storybook: 10.6.9(@types/react@19.2.18)(prettier@3.9.10)(react@19.2.8)
-      vite: 6.4.5(@types/node@25.9.12)(sass@1.105.0)(yaml@2.9.1)
+      vite: 6.4.6(@types/node@25.9.12)(sass@1.105.0)(yaml@2.9.1)
     transitivePeerDependencies:
       - esbuild
       - lit
@@ -2721,14 +2721,14 @@ snapshots:
       chai: 5.3.3
       tinyrainbow: 2.0.0
 
-  '@vitest/mocker@5.0.5(vite@6.4.5(@types/node@25.9.12)(sass@1.105.0)(yaml@2.9.1))':
+  '@vitest/mocker@5.0.5(vite@6.4.6(@types/node@25.9.12)(sass@1.105.0)(yaml@2.9.1))':
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       '@vitest/spy': 5.0.5
       estree-walker: 3.0.3
       magic-string: 1.4.3
     optionalDependencies:
-      vite: 6.4.5(@types/node@25.9.12)(sass@1.105.0)(yaml@2.9.1)
+      vite: 6.4.6(@types/node@25.9.12)(sass@1.105.0)(yaml@2.9.1)
 
   '@vitest/pretty-format@3.2.4':
     dependencies:
@@ -2752,7 +2752,7 @@ snapshots:
       pathe: 2.0.3
       sirv: 3.0.2
       tinyrainbow: 3.2.0
-      vitest: 5.0.5(@types/node@25.9.12)(@vitest/ui@5.0.5)(happy-dom@21.0.4)(vite@6.4.5(@types/node@25.9.12)(sass@1.105.0)(yaml@2.9.1))
+      vitest: 5.0.5(@types/node@25.9.12)(@vitest/ui@5.0.5)(happy-dom@21.0.4)(vite@6.4.6(@types/node@25.9.12)(sass@1.105.0)(yaml@2.9.1))
 
   '@vitest/utils@3.2.4':
     dependencies:
@@ -3507,7 +3507,7 @@ snapshots:
       base64-arraybuffer: 1.0.2
     optional: true
 
-  vite@6.4.5(@types/node@25.9.12)(sass@1.105.0)(yaml@2.9.1):
+  vite@6.4.6(@types/node@25.9.12)(sass@1.105.0)(yaml@2.9.1):
     dependencies:
       esbuild: 0.25.12
       fdir: 6.5.0(picomatch@4.0.7)
@@ -3521,10 +3521,10 @@ snapshots:
       sass: 1.105.0
       yaml: 2.9.1
 
-  vitest@5.0.5(@types/node@25.9.12)(@vitest/ui@5.0.5)(happy-dom@21.0.4)(vite@6.4.5(@types/node@25.9.12)(sass@1.105.0)(yaml@2.9.1)):
+  vitest@5.0.5(@types/node@25.9.12)(@vitest/ui@5.0.5)(happy-dom@21.0.4)(vite@6.4.6(@types/node@25.9.12)(sass@1.105.0)(yaml@2.9.1)):
     dependencies:
       '@types/chai': 5.2.3
-      '@vitest/mocker': 5.0.5(vite@6.4.5(@types/node@25.9.12)(sass@1.105.0)(yaml@2.9.1))
+      '@vitest/mocker': 5.0.5(vite@6.4.6(@types/node@25.9.12)(sass@1.105.0)(yaml@2.9.1))
       chai: 6.3.0
       es-module-lexer: 2.3.2
       expect-type: 1.4.0
@@ -3535,7 +3535,7 @@ snapshots:
       tinybench: 6.2.2
       tinyexec: 1.3.1
       tinyglobby: 0.2.17
-      vite: 6.4.5(@types/node@25.9.12)(sass@1.105.0)(yaml@2.9.1)
+      vite: 6.4.6(@types/node@25.9.12)(sass@1.105.0)(yaml@2.9.1)
       why-is-node-running: 3.2.1
     optionalDependencies:
       '@types/node': 25.9.12
