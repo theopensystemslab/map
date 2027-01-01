@@ -45,7 +45,7 @@
     "@storybook/addon-docs": "^10.4.5",
     "@storybook/web-components-vite": "^10.4.5",
     "@testing-library/dom": "^10.4.2",
-    "@testing-library/user-event": "^14.6.1",
+    "@testing-library/user-event": "^14.6.15",
     "@types/file-saver": "^2.0.7",
     "@types/node": "~25.9.12",
     "@types/ol-ext": "npm:@siedlerchr/types-ol-ext@^3.6.3",
