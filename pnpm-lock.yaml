@@ -60,8 +60,8 @@ importers:
         specifier: ^10.4.5
         version: 10.5.10(@types/react@19.2.18)(esbuild@0.28.2)(rollup@4.67.4)(storybook@10.6.9(@types/react@19.2.18)(prettier@3.9.10)(react@19.2.8))(vite@6.4.5(@types/node@25.9.12)(sass@1.105.0)(yaml@2.9.1))
       '@storybook/web-components-vite':
-        specifier: ^10.4.5
-        version: 10.5.10(esbuild@0.28.2)(lit@3.3.3)(rollup@4.67.4)(storybook@10.6.9(@types/react@19.2.18)(prettier@3.9.10)(react@19.2.8))(vite@6.4.5(@types/node@25.9.12)(sass@1.105.0)(yaml@2.9.1))
+        specifier: ^10.6.9
+        version: 10.6.9(lit@3.3.3)(storybook@10.6.9(@types/react@19.2.18)(prettier@3.9.10)(react@19.2.8))(vite@6.4.5(@types/node@25.9.12)(sass@1.105.0)(yaml@2.9.1))
       '@testing-library/dom':
         specifier: ^10.4.2
         version: 10.4.2
@@ -1007,10 +1007,10 @@ packages:
       '@types/react':
         optional: true
 
-  '@storybook/builder-vite@10.5.10':
-    resolution: {integrity: sha512-O4GgIP0tKLRueom3EmU3OaBUHKjNYj+jkOvmTIkn3PYTiWVkCuHqSKEs4ADvRyaQuLH+peHhFe4JtkNC9KbtrQ==}
+  '@storybook/builder-vite@10.6.9':
+    resolution: {integrity: sha512-Zu1VgF9PCfBKaR6b5MOQngDcISsaaD/wmuDTFLTPA2Nb1N4jfgk6d0DKaApWS6QQ7HchhxREyoc4eid61B9+lA==}
     peerDependencies:
-      storybook: ^10.5.10
+      storybook: ^10.6.9
       vite: ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0
 
   '@storybook/csf-plugin@10.5.10':
@@ -1058,17 +1058,17 @@ packages:
       '@types/react-dom':
         optional: true
 
-  '@storybook/web-components-vite@10.5.10':
-    resolution: {integrity: sha512-dCsfpXCrR5DezLk1zJkN4wtZm7VoVrSsjTJ2sQCTBIGMcQZlbMq+U8FC8rZ5pNd/CxzNKABAJjE3P+jQC3lImw==}
+  '@storybook/web-components-vite@10.6.9':
+    resolution: {integrity: sha512-WTviPy39Xc1WwC3ZFp5cg3ACK3TSR7/gx4fIGUPSfeCwQWvvShRo6u104Cy6ajO9nPst1PmUvYrjACZ6mqR+bQ==}
     peerDependencies:
-      storybook: ^10.5.10
+      storybook: ^10.6.9
       vite: ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0
 
-  '@storybook/web-components@10.5.10':
-    resolution: {integrity: sha512-32l6lUjrJ7SrM71C1Uqc2KvV8DU7dXh0ph1A4sPgmNkFPv7LNPoiaOPH+m0FMQ4QCk3gZHLZQU1Yb2iLvHrvWA==}
+  '@storybook/web-components@10.6.9':
+    resolution: {integrity: sha512-1O8uLoPaJ/pEcxKfNDVrSYsFRh5BktRyGL05IlycQ3YMr2ikb9FbILfMgne4h6TRk2ILBXW3ghwVOK9h/aFi0A==}
     peerDependencies:
       lit: ^2.0.0 || ^3.0.0
-      storybook: ^10.5.10
+      storybook: ^10.6.9
 
   '@testing-library/dom@10.4.2':
     resolution: {integrity: sha512-yzr2S9HyAIdhz2/6qHgbs665Q7PKVcDF05vsOlHPxG1mo36gKVesdYVeDLnXgfjJ03CrKRk08knc6+E/9m8v2Q==}
@@ -2565,16 +2565,11 @@ snapshots:
       - vite
       - webpack
 
-  '@storybook/builder-vite@10.5.10(esbuild@0.28.2)(rollup@4.67.4)(storybook@10.6.9(@types/react@19.2.18)(prettier@3.9.10)(react@19.2.8))(vite@6.4.5(@types/node@25.9.12)(sass@1.105.0)(yaml@2.9.1))':
+  '@storybook/builder-vite@10.6.9(storybook@10.6.9(@types/react@19.2.18)(prettier@3.9.10)(react@19.2.8))(vite@6.4.5(@types/node@25.9.12)(sass@1.105.0)(yaml@2.9.1))':
     dependencies:
-      '@storybook/csf-plugin': 10.5.10(esbuild@0.28.2)(rollup@4.67.4)(storybook@10.6.9(@types/react@19.2.18)(prettier@3.9.10)(react@19.2.8))(vite@6.4.5(@types/node@25.9.12)(sass@1.105.0)(yaml@2.9.1))
       storybook: 10.6.9(@types/react@19.2.18)(prettier@3.9.10)(react@19.2.8)
       ts-dedent: 2.3.0
       vite: 6.4.5(@types/node@25.9.12)(sass@1.105.0)(yaml@2.9.1)
-    transitivePeerDependencies:
-      - esbuild
-      - rollup
-      - webpack
 
   '@storybook/csf-plugin@10.5.10(esbuild@0.28.2)(rollup@4.67.4)(storybook@10.6.9(@types/react@19.2.18)(prettier@3.9.10)(react@19.2.8))(vite@6.4.5(@types/node@25.9.12)(sass@1.105.0)(yaml@2.9.1))':
     dependencies:
@@ -2603,19 +2598,16 @@ snapshots:
     optionalDependencies:
       '@types/react': 19.2.18
 
-  '@storybook/web-components-vite@10.5.10(esbuild@0.28.2)(lit@3.3.3)(rollup@4.67.4)(storybook@10.6.9(@types/react@19.2.18)(prettier@3.9.10)(react@19.2.8))(vite@6.4.5(@types/node@25.9.12)(sass@1.105.0)(yaml@2.9.1))':
+  '@storybook/web-components-vite@10.6.9(lit@3.3.3)(storybook@10.6.9(@types/react@19.2.18)(prettier@3.9.10)(react@19.2.8))(vite@6.4.5(@types/node@25.9.12)(sass@1.105.0)(yaml@2.9.1))':
     dependencies:
-      '@storybook/builder-vite': 10.5.10(esbuild@0.28.2)(rollup@4.67.4)(storybook@10.6.9(@types/react@19.2.18)(prettier@3.9.10)(react@19.2.8))(vite@6.4.5(@types/node@25.9.12)(sass@1.105.0)(yaml@2.9.1))
-      '@storybook/web-components': 10.5.10(lit@3.3.3)(storybook@10.6.9(@types/react@19.2.18)(prettier@3.9.10)(react@19.2.8))
+      '@storybook/builder-vite': 10.6.9(storybook@10.6.9(@types/react@19.2.18)(prettier@3.9.10)(react@19.2.8))(vite@6.4.5(@types/node@25.9.12)(sass@1.105.0)(yaml@2.9.1))
+      '@storybook/web-components': 10.6.9(lit@3.3.3)(storybook@10.6.9(@types/react@19.2.18)(prettier@3.9.10)(react@19.2.8))
       storybook: 10.6.9(@types/react@19.2.18)(prettier@3.9.10)(react@19.2.8)
       vite: 6.4.5(@types/node@25.9.12)(sass@1.105.0)(yaml@2.9.1)
     transitivePeerDependencies:
-      - esbuild
       - lit
-      - rollup
-      - webpack
 
-  '@storybook/web-components@10.5.10(lit@3.3.3)(storybook@10.6.9(@types/react@19.2.18)(prettier@3.9.10)(react@19.2.8))':
+  '@storybook/web-components@10.6.9(lit@3.3.3)(storybook@10.6.9(@types/react@19.2.18)(prettier@3.9.10)(react@19.2.8))':
     dependencies:
       '@storybook/global': 5.0.0
       lit: 3.3.3
